@@ -31,6 +31,22 @@ Here are some ideas to get you started:
 
 ## Let's talk about some of my projects
 
+# AI Social Media Manager Platform (private)
+
+AI-powered platform for scheduling, publishing and creating content across multiple social networks from one place. Built on top of an open-source scheduler, extended with AI content creation and multi-platform management.
+
+- **Stack:** TypeScript · Next.js · NestJS · LLM
+
+---
+
+# Short Video Recorder – Mobile Presentation App (private)
+
+Android app for building slide decks on the phone and presenting them in a clean mode with no app UI visible, so the screen can be recorded straight into short videos. Edit mode for adding, reordering and deleting slides; presentation mode for distraction-free playback.
+
+- **Stack:** Java · Android (native)
+
+---
+
 # Nany Social – Social Media Automation Suite (Chrome Extension + Scheduler)
 
 Automate up to 30 social platforms from one dashboard. A **Chrome extension** ([nany-social](https://github.com/partho5/nany-social)) guides non-technical users step by step through creating the API credentials each platform needs (Facebook, Instagram, Threads, YouTube, LinkedIn, TikTok, X), highlighting the exact button to press and doing the no-decision steps automatically. It pairs with a Postiz-based scheduling/publishing platform ([postiz-clone-public](https://github.com/partho5/postiz-clone-public)) for AI-assisted content creation and multi-platform posting.
@@ -86,6 +102,14 @@ Chrome extension that automates Facebook and LinkedIn engagement: AI-written com
 
 ---
 
+# iSelf – Mental Health Consultancy Platform (private)
+
+Web platform for managing mental health assessments and consultations, with AI-generated clinical reports for practitioners and online payment integration.
+
+- **Stack:** Laravel 12 · MySQL · Blade · Bootstrap · Claude API · payment gateway
+
+---
+
 # Simple App Logging API
 
 Minimal Supabase-backed logging API for Vercel serverless functions with a static log viewer. ([repo](https://github.com/partho5/simple-app-logging-api))
@@ -109,6 +133,14 @@ Automated faceless-YouTube pipeline: topic in, cinematic 1080p video out. AI scr
 # Live Presentation Cue Deck
 
 PySide6 desktop app for recording video tutorials: loops a fullscreen background video with a floating always-on-top checklist of talking points you click through live. ([repo](https://github.com/partho5/Live-Presentation-Cue-Deck))
+
+---
+
+# Vocabulary Pro – Backend Server (private)
+
+Laravel backend that powers the Vocabulary Pro mobile app and its content automation (word-of-the-day style content).
+
+- **Stack:** Laravel · PHP · MySQL
 
 ---
 
@@ -201,6 +233,30 @@ An advanced AI tool that can  **mimic Human-Writing style** in a degree that you
 
 ---
 
+
+# LinkedIn Growth API Server (private)
+
+Backend service behind the LinkedIn automation tools: handles AI-assisted engagement and growth workflows for LinkedIn accounts.
+
+- **Stack:** TypeScript · Next.js · Tailwind
+
+---
+
+# Quily – AI Content Creation Service (private)
+
+AI-driven content creation service for producing publish-ready content.
+
+- **Stack:** TypeScript
+
+---
+
+# Various Services – Shared Backend (private)
+
+Laravel app that serves discrete backend functions needed by several of my products (licensing, utilities and small APIs) in one maintainable place.
+
+- **Stack:** Laravel · PHP
+
+---
 
 # AI Hardware Diagnostics Software - RAG & Computer Vision
 
