@@ -33,7 +33,13 @@ Here are some ideas to get you started:
 
 # AI Social Media Manager Platform (private)
 
-AI-powered platform for scheduling, publishing and creating content across multiple social networks from one place. Built on top of an open-source scheduler, extended with AI content creation and multi-platform management.
+One workspace to create, schedule and publish content across many social networks, with AI helping write the posts.
+
+### Why it matters
+
+- **Hours saved every week:** plan a month of content in one sitting instead of logging into each network.
+- **Consistent presence:** scheduled posts keep brands active even when the team is busy.
+- **Better content, faster:** AI drafts get you from idea to publish-ready post without a blank page.
 
 - **Stack:** TypeScript · Next.js · NestJS · LLM
 
@@ -41,7 +47,13 @@ AI-powered platform for scheduling, publishing and creating content across multi
 
 # Short Video Recorder – Mobile Presentation App (private)
 
-Android app for building slide decks on the phone and presenting them in a clean mode with no app UI visible, so the screen can be recorded straight into short videos. Edit mode for adding, reordering and deleting slides; presentation mode for distraction-free playback.
+An Android app that turns slides into clean, UI-free presentations you can screen-record straight into short videos.
+
+### Why it matters
+
+- **Professional-looking videos from a phone:** no buttons or menus in the recording, so no editing needed to hide them.
+- **No extra software:** build, reorder and present slides in one app, anywhere.
+- **Quick turnaround:** makes explainers and tutorials in minutes, not hours.
 
 - **Stack:** Java · Android (native)
 
@@ -49,16 +61,27 @@ Android app for building slide decks on the phone and presenting them in a clean
 
 # Nany Social – Social Media Automation Suite (Chrome Extension + Scheduler)
 
-Automate up to 30 social platforms from one dashboard. A **Chrome extension** ([nany-social](https://github.com/partho5/nany-social)) guides non-technical users step by step through creating the API credentials each platform needs (Facebook, Instagram, Threads, YouTube, LinkedIn, TikTok, X), highlighting the exact button to press and doing the no-decision steps automatically. It pairs with a Postiz-based scheduling/publishing platform ([postiz-clone-public](https://github.com/partho5/postiz-clone-public)) for AI-assisted content creation and multi-platform posting.
+A guided Chrome extension that walks non-technical users through the hardest part of social media automation: getting API credentials from Facebook, Instagram, Threads, YouTube, LinkedIn, TikTok and X. It pairs with a Postiz-based scheduler for AI-assisted posting across platforms. ([repo](https://github.com/partho5/nany-social))
+
+### Why it matters
+
+- **Removes the biggest onboarding barrier:** what normally takes technical know-how and long documentation becomes one clear step at a time.
+- **Fewer mistakes and support requests:** the extension highlights the exact button and does the no-decision steps itself.
+- **One dashboard, many platforms:** connect once, then publish everywhere.
 
 - **Stack:** TypeScript · Chrome Extension · Next.js · Postiz · OAuth
-- **Impact:** removes the biggest onboarding barrier (API key setup) for social media automation.
 
 ---
 
 # Nanybot.com – SEO & LLM-Optimised Blog Platform
 
-Landing page and blog system for the Nany product family ([nanybot.com](https://github.com/partho5/nanybot.com)). Laravel + React/TypeScript, non-SPA for fast loading and clean crawling by search engines and LLMs, with categories, tags, author cards, lazy-loaded captioned images, and an API-key webhook for scheduling articles from external clients.
+The home and blog of the Nany product family, built to be fast for readers and easy for search engines and AI assistants to read. ([repo](https://github.com/partho5/nanybot.com))
+
+### Why it matters
+
+- **More organic traffic:** clean, crawlable pages and properly captioned, lazy-loaded images support search rankings.
+- **Great reader experience:** very fast page loads with no heavy single-page-app wait.
+- **Hands-off publishing:** an API-key webhook lets outside tools schedule articles automatically.
 
 - **Stack:** Laravel · PHP · React · TypeScript
 
@@ -66,7 +89,13 @@ Landing page and blog system for the Nany product family ([nanybot.com](https://
 
 # Daily Affirmation for Women – Android App
 
-A calm, science-grounded native Android practice app. 100% offline and private. ([repo](https://github.com/partho5/Daily-Affirmation-for-Women))
+A calm, science-grounded daily practice app for building a positive habit. ([repo](https://github.com/partho5/Daily-Affirmation-for-Women))
+
+### Why it matters
+
+- **Total privacy:** works 100% offline, so personal data never leaves the phone.
+- **Low friction:** short daily practice that fits into a busy day.
+- **Pleasant to use:** clean Material 3 design that feels calming.
 
 - **Stack:** Kotlin · Jetpack Compose · Material 3
 
@@ -74,7 +103,12 @@ A calm, science-grounded native Android practice app. 100% offline and private. 
 
 # Ekadashi – Vrata Reminder (Android)
 
-Reminder app for Ekadashi fasting days. ([repo](https://github.com/partho5/Ekadashi))
+A simple reminder app for Ekadashi fasting days. ([repo](https://github.com/partho5/Ekadashi))
+
+### Why it matters
+
+- **Never miss an observance:** timely reminders instead of checking a calendar.
+- **Peace of mind:** plan meals and the day ahead with the dates already tracked.
 
 - **Stack:** Kotlin · Android
 
@@ -82,13 +116,26 @@ Reminder app for Ekadashi fasting days. ([repo](https://github.com/partho5/Ekada
 
 # AI-Assisted Coding – Modular Supervised Build
 
-A reusable, stack-agnostic prompt system for building software across many small AI coding sessions while keeping the project organised, architecturally consistent and token-cost aware. Just Markdown files, nothing to install. ([repo](https://github.com/partho5/ai-assisted-coding))
+A reusable prompt system for building software across many short AI coding sessions without the project drifting out of control. ([repo](https://github.com/partho5/ai-assisted-coding))
+
+### Why it matters
+
+- **Consistent architecture:** each session follows the same plan, so code stays organised as it grows.
+- **Lower AI costs:** small, focused sessions save tokens.
+- **Stay in control:** you supervise every step, and nothing needs installing, just Markdown files.
+
+- **Stack:** Markdown prompt system (stack-agnostic)
 
 ---
 
 # AI-Native Learning Platform
 
-Learning platform where your activities build a portfolio that shows your real skill. ([repo](https://github.com/partho5/ai-assisted-learning-platform))
+A learning platform where what you do while learning becomes a living portfolio of your real skills. ([repo](https://github.com/partho5/ai-assisted-learning-platform))
+
+### Why it matters
+
+- **Proof instead of claims:** employers see actual work, not just certificates.
+- **Learning that pays off:** every activity adds to something you can show.
 
 - **Stack:** TypeScript
 
@@ -96,7 +143,13 @@ Learning platform where your activities build a portfolio that shows your real s
 
 # Social Media Activity Automation Extension
 
-Chrome extension that automates Facebook and LinkedIn engagement: AI-written comments in your brand voice, human-like pacing, lead capture from posts and analytics. ([repo](https://github.com/partho5/social-media-activity-automation-extension))
+A Chrome extension that keeps Facebook and LinkedIn engagement going with AI-written comments in your own brand voice. ([repo](https://github.com/partho5/social-media-activity-automation-extension))
+
+### Why it matters
+
+- **Stay visible without the daily grind:** regular, relevant comments build presence while you work on other things.
+- **Safer, more natural:** human-like pacing avoids looking like a bot.
+- **Turns engagement into leads:** captures prospects from posts and tracks what works.
 
 - **Stack:** TypeScript · Chrome Extension · LLM
 
@@ -104,7 +157,13 @@ Chrome extension that automates Facebook and LinkedIn engagement: AI-written com
 
 # iSelf – Mental Health Consultancy Platform (private)
 
-Web platform for managing mental health assessments and consultations, with AI-generated clinical reports for practitioners and online payment integration.
+A web platform where people take mental health assessments and book consultations, with AI-generated clinical reports for practitioners.
+
+### Why it matters
+
+- **More time for patients:** practitioners get a structured report drafted for them instead of writing from scratch.
+- **Smoother client journey:** assessment, consultation and online payment in one place.
+- **Consistent quality:** every assessment is summarised in the same clear format.
 
 - **Stack:** Laravel 12 · MySQL · Blade · Bootstrap · Claude API · payment gateway
 
@@ -112,19 +171,39 @@ Web platform for managing mental health assessments and consultations, with AI-g
 
 # Simple App Logging API
 
-Minimal Supabase-backed logging API for Vercel serverless functions with a static log viewer. ([repo](https://github.com/partho5/simple-app-logging-api))
+A tiny, ready-to-deploy logging service for apps running on serverless platforms. ([repo](https://github.com/partho5/simple-app-logging-api))
+
+### Why it matters
+
+- **Find bugs faster:** logs from every app in one searchable viewer.
+- **Almost free to run:** serverless plus Supabase, with nothing to maintain.
+
+- **Stack:** Supabase · Vercel serverless · HTML
 
 ---
 
 # Latest News per Industry
 
-Scrapes and organises the latest news by industry. ([repo](https://github.com/partho5/latest-news-per-industry))
+Collects and organises the newest news for each industry. ([repo](https://github.com/partho5/latest-news-per-industry))
+
+### Why it matters
+
+- **Stay informed in minutes:** skim one organised feed instead of visiting many sites.
+- **Content ideas on tap:** fresh industry news to fuel posts and newsletters.
+
+- **Stack:** Web scraping
 
 ---
 
 # Faceless Cinematic Video Production Pipeline
 
-Automated faceless-YouTube pipeline: topic in, cinematic 1080p video out. AI script, narrated TTS, word-timed captions, 10-layer render, QA and upload. ([repo](https://github.com/partho5/faceless-cinematic-video-production-pipeline))
+Give it a topic and it produces a finished, cinematic 1080p YouTube video: AI script, narration, captions, rendering, quality checks and upload. ([repo](https://github.com/partho5/faceless-cinematic-video-production-pipeline))
+
+### Why it matters
+
+- **Publish videos without a camera or editor:** no on-screen presence or editing skills needed.
+- **Scales a channel:** consistent output at a fraction of the usual time and cost.
+- **Reliable quality:** automated QA catches problems before upload.
 
 - **Stack:** Python · LLM · TTS · FFmpeg
 
@@ -132,13 +211,25 @@ Automated faceless-YouTube pipeline: topic in, cinematic 1080p video out. AI scr
 
 # Live Presentation Cue Deck
 
-PySide6 desktop app for recording video tutorials: loops a fullscreen background video with a floating always-on-top checklist of talking points you click through live. ([repo](https://github.com/partho5/Live-Presentation-Cue-Deck))
+A desktop app for recording video tutorials: a looping background video plays fullscreen while a floating checklist of talking points stays on top. ([repo](https://github.com/partho5/Live-Presentation-Cue-Deck))
+
+### Why it matters
+
+- **Smoother, more confident recordings:** never lose your place or forget a point.
+- **Fewer retakes:** click through topics live and see progress at a glance.
+
+- **Stack:** Python · PySide6
 
 ---
 
 # Vocabulary Pro – Backend Server (private)
 
-Laravel backend that powers the Vocabulary Pro mobile app and its content automation (word-of-the-day style content).
+The Laravel backend behind the Vocabulary Pro app and its daily word content.
+
+### Why it matters
+
+- **Learners get fresh words every day:** content is served reliably to the app.
+- **Easy to grow:** one backend supports the app and the automated social posting.
 
 - **Stack:** Laravel · PHP · MySQL
 
@@ -146,13 +237,26 @@ Laravel backend that powers the Vocabulary Pro mobile app and its content automa
 
 # Claude Code Permission Sound
 
-Plays an audio alert whenever Claude Code (CLI or VS Code) asks for approval or input. ([repo](https://github.com/partho5/claude-code-permission-sound))
+Plays an audio alert whenever Claude Code (CLI or VS Code) is waiting for your approval or input. ([repo](https://github.com/partho5/claude-code-permission-sound))
+
+### Why it matters
+
+- **No more idle waiting:** you can work elsewhere and still know the moment Claude needs you.
+- **Faster AI-assisted coding:** less time lost between prompts.
+
+- **Stack:** Python
 
 ---
 
 # DownFlix – Local-First Media Streaming
 
-Turns a personal video collection into a private Netflix-like experience with offline playback, smart organisation and local device sync. ([repo](https://github.com/partho5/DownFlix))
+Turns your own video collection into a private, Netflix-like library. ([repo](https://github.com/partho5/DownFlix))
+
+### Why it matters
+
+- **Your media, your control:** nothing is uploaded to third-party services.
+- **Watch anywhere:** offline playback and local device sync.
+- **Easy to find things:** smart organisation of a messy video folder.
 
 - **Stack:** TypeScript
 
@@ -160,7 +264,12 @@ Turns a personal video collection into a private Netflix-like experience with of
 
 # TopClipsFromMovie
 
-Extracts exciting clips from full-length movies, edits them into short-form reels and schedules them to Facebook Pages. ([repo](https://github.com/partho5/TopClipsFromMovie))
+Finds the most exciting moments in full-length movies, edits them into short reels and schedules them to Facebook Pages. ([repo](https://github.com/partho5/TopClipsFromMovie))
+
+### Why it matters
+
+- **Grows page reach on autopilot:** a steady stream of short, engaging clips.
+- **Replaces hours of manual editing:** clip selection, editing and scheduling are automated.
 
 - **Stack:** Python
 
@@ -168,15 +277,25 @@ Extracts exciting clips from full-length movies, edits them into short-form reel
 
 # AI-Powered YouTube Title Generator
 
-Research pipeline combining YouTube Suggest, Google Trends and YouTube Data API v3 with GPT to generate optimised titles from a raw idea. ([repo](https://github.com/partho5/ai-powered-youtube-title-generator))
+Turns a raw video idea into optimised titles using real search and trend data plus GPT. ([repo](https://github.com/partho5/ai-powered-youtube-title-generator))
 
-- **Stack:** TypeScript · OpenAI
+### Why it matters
+
+- **More clicks and views:** titles are based on what people actually search for.
+- **Less guesswork:** YouTube Suggest, Google Trends and YouTube data combined in one step.
+
+- **Stack:** TypeScript · OpenAI · YouTube Data API v3
 
 ---
 
 # ARWrench AI – "Mechanic in Your Pocket" API
 
-FastAPI service that owns the AI reasoning for a mobile diagnostics app: drives the diagnostic conversation, requests photos when needed and declares findings. ([repo](https://github.com/partho5/Wrench))
+The AI brain of a mobile diagnostics app: it asks the right questions, requests photos when needed and reaches a diagnosis. ([repo](https://github.com/partho5/Wrench))
+
+### Why it matters
+
+- **Faster fault-finding:** users get guided to the likely problem instead of searching forums.
+- **Cuts unnecessary repair costs:** clearer findings before anyone buys parts or books a mechanic.
 
 - **Stack:** Python · FastAPI · LLM
 
@@ -184,7 +303,13 @@ FastAPI service that owns the AI reasoning for a mobile diagnostics app: drives 
 
 # AI Journalist Agent
 
-Scrapes news sources, filters and ranks articles with an LLM, writes Facebook-ready editorials and drip-posts one per hour to a Page. ([repo](https://github.com/partho5/ai-journalist))
+Scrapes news sources, picks the stories worth covering, writes Facebook-ready editorials and posts one per hour. ([repo](https://github.com/partho5/ai-journalist))
+
+### Why it matters
+
+- **A news page that runs itself:** steady daily content with no writer needed.
+- **Better story selection:** the AI removes duplicates and ranks what matters.
+- **Steady audience growth:** consistent hourly posting keeps followers engaged.
 
 - **Stack:** Python · OpenAI
 
@@ -192,7 +317,13 @@ Scrapes news sources, filters and ranks articles with an LLM, writes Facebook-re
 
 # Facebook Proxy Poster
 
-Privacy-first web app for posting anonymously to a Facebook Page. No accounts, no stored user data. ([repo](https://github.com/partho5/facebook-proxy-posting))
+A web app that lets anyone post to a Facebook Page anonymously. ([repo](https://github.com/partho5/facebook-proxy-posting))
+
+### Why it matters
+
+- **Real anonymity:** no accounts, no logins, no stored user data.
+- **Encourages honest contributions:** people can share without fear of being identified.
+- **Safe for admins:** an automatic disclaimer is added to every post.
 
 - **Stack:** Python · FastAPI · Nginx
 
@@ -236,7 +367,12 @@ An advanced AI tool that can  **mimic Human-Writing style** in a degree that you
 
 # LinkedIn Growth API Server (private)
 
-Backend service behind the LinkedIn automation tools: handles AI-assisted engagement and growth workflows for LinkedIn accounts.
+The backend behind my LinkedIn automation tools, handling AI-assisted engagement and growth workflows.
+
+### Why it matters
+
+- **Grows a professional network on autopilot:** regular, relevant activity without daily effort.
+- **One reusable engine:** powers several LinkedIn tools from a single service.
 
 - **Stack:** TypeScript · Next.js · Tailwind
 
@@ -244,7 +380,12 @@ Backend service behind the LinkedIn automation tools: handles AI-assisted engage
 
 # Quily – AI Content Creation Service (private)
 
-AI-driven content creation service for producing publish-ready content.
+An AI service for producing publish-ready content quickly.
+
+### Why it matters
+
+- **Faster content production:** go from idea to draft in minutes.
+- **Consistent quality:** a repeatable process instead of ad-hoc writing.
 
 - **Stack:** TypeScript
 
@@ -252,7 +393,12 @@ AI-driven content creation service for producing publish-ready content.
 
 # Various Services – Shared Backend (private)
 
-Laravel app that serves discrete backend functions needed by several of my products (licensing, utilities and small APIs) in one maintainable place.
+One Laravel app that serves the small backend functions needed by several of my products.
+
+### Why it matters
+
+- **Build once, reuse everywhere:** new products get licensing, utilities and APIs without rebuilding them.
+- **Easier maintenance:** fixes and updates happen in one place.
 
 - **Stack:** Laravel · PHP
 
