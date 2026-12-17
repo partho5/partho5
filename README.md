@@ -329,42 +329,6 @@ A web app that lets anyone post to a Facebook Page anonymously. ([repo](https://
 
 ---
 
-# SEO Article Writer - OpenAI, AI Agent
-
-An advanced AI tool that can  **mimic Human-Writing style** in a degree that you can't tell the difference. generates **SEO-friendly, long-form articles** with **featured image** and **in-article images**—instantly. It performs complete On-page SEO along with the article.  It writes all the articles complying **Google's E-E-A-T** guideline.
-
-### Features  
-
-- **Simple Input:** Just enter a **keyword** to create a full article.  
-- **AI-Optimized Writing:** Uses smart prompts to ensure **quality and relevance**.  
-- **SEO-Ready Content:** Achieves top **SEO and readability scores**.  
-- **Extended Content Generation:** Expands articles **dynamically** using AI.  
-- **Auto-Generated Images:** Creates **featured and contextual images**.  
-- **External Link Automation:** Adds **relevant authority links** via Google CSE.  
-- **Internal Linking:** Automatically Adds internal links in article if match found in your wordpress blog.  
-- **One-Click Publishing:** Direct posting to **WordPress with metadata**.  
-- **Cloud Storage:** Secure image hosting with **AWS S3 integration**.
-
-### Technologies Used
-
-- Next.js
-- Typescript
-- AWS Lambda
-- DynamoDB
-- Python
-- Express.js
-- Socket.io
-- WordPress REST API
-
-### Business Impact
-
-- **Time-Saving:** Completes tasks in 1 minute that typically require 7-8 hours.
-- **Cost-Efficient:** Reduces reliance on manual content creation.
-- **Scalable:** Designed for bulk content generation and publishing.
-
----
-
-
 # LinkedIn Growth API Server (private)
 
 The backend behind my LinkedIn automation tools, handling AI-assisted engagement and growth workflows.
@@ -403,6 +367,42 @@ One Laravel app that serves the small backend functions needed by several of my 
 - **Stack:** Laravel · PHP
 
 ---
+
+# SEO Article Writer - OpenAI, AI Agent
+
+An advanced AI tool that can  **mimic Human-Writing style** in a degree that you can't tell the difference. generates **SEO-friendly, long-form articles** with **featured image** and **in-article images**—instantly. It performs complete On-page SEO along with the article.  It writes all the articles complying **Google's E-E-A-T** guideline.
+
+### Features  
+
+- **Simple Input:** Just enter a **keyword** to create a full article.  
+- **AI-Optimized Writing:** Uses smart prompts to ensure **quality and relevance**.  
+- **SEO-Ready Content:** Achieves top **SEO and readability scores**.  
+- **Extended Content Generation:** Expands articles **dynamically** using AI.  
+- **Auto-Generated Images:** Creates **featured and contextual images**.  
+- **External Link Automation:** Adds **relevant authority links** via Google CSE.  
+- **Internal Linking:** Automatically Adds internal links in article if match found in your wordpress blog.  
+- **One-Click Publishing:** Direct posting to **WordPress with metadata**.  
+- **Cloud Storage:** Secure image hosting with **AWS S3 integration**.
+
+### Technologies Used
+
+- Next.js
+- Typescript
+- AWS Lambda
+- DynamoDB
+- Python
+- Express.js
+- Socket.io
+- WordPress REST API
+
+### Business Impact
+
+- **Time-Saving:** Completes tasks in 1 minute that typically require 7-8 hours.
+- **Cost-Efficient:** Reduces reliance on manual content creation.
+- **Scalable:** Designed for bulk content generation and publishing.
+
+---
+
 
 # AI Hardware Diagnostics Software - RAG & Computer Vision
 
