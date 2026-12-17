@@ -31,6 +31,141 @@ Here are some ideas to get you started:
 
 ## Let's talk about some of my projects
 
+# Nany Social – Social Media Automation Suite (Chrome Extension + Scheduler)
+
+Automate up to 30 social platforms from one dashboard. A **Chrome extension** ([nany-social](https://github.com/partho5/nany-social)) guides non-technical users step by step through creating the API credentials each platform needs (Facebook, Instagram, Threads, YouTube, LinkedIn, TikTok, X), highlighting the exact button to press and doing the no-decision steps automatically. It pairs with a Postiz-based scheduling/publishing platform ([postiz-clone-public](https://github.com/partho5/postiz-clone-public)) for AI-assisted content creation and multi-platform posting.
+
+- **Stack:** TypeScript · Chrome Extension · Next.js · Postiz · OAuth
+- **Impact:** removes the biggest onboarding barrier (API key setup) for social media automation.
+
+---
+
+# Nanybot.com – SEO & LLM-Optimised Blog Platform
+
+Landing page and blog system for the Nany product family ([nanybot.com](https://github.com/partho5/nanybot.com)). Laravel + React/TypeScript, non-SPA for fast loading and clean crawling by search engines and LLMs, with categories, tags, author cards, lazy-loaded captioned images, and an API-key webhook for scheduling articles from external clients.
+
+- **Stack:** Laravel · PHP · React · TypeScript
+
+---
+
+# Daily Affirmation for Women – Android App
+
+A calm, science-grounded native Android practice app. 100% offline and private. ([repo](https://github.com/partho5/Daily-Affirmation-for-Women))
+
+- **Stack:** Kotlin · Jetpack Compose · Material 3
+
+---
+
+# Ekadashi – Vrata Reminder (Android)
+
+Reminder app for Ekadashi fasting days. ([repo](https://github.com/partho5/Ekadashi))
+
+- **Stack:** Kotlin · Android
+
+---
+
+# AI-Assisted Coding – Modular Supervised Build
+
+A reusable, stack-agnostic prompt system for building software across many small AI coding sessions while keeping the project organised, architecturally consistent and token-cost aware. Just Markdown files, nothing to install. ([repo](https://github.com/partho5/ai-assisted-coding))
+
+---
+
+# AI-Native Learning Platform
+
+Learning platform where your activities build a portfolio that shows your real skill. ([repo](https://github.com/partho5/ai-assisted-learning-platform))
+
+- **Stack:** TypeScript
+
+---
+
+# Social Media Activity Automation Extension
+
+Chrome extension that automates Facebook and LinkedIn engagement: AI-written comments in your brand voice, human-like pacing, lead capture from posts and analytics. ([repo](https://github.com/partho5/social-media-activity-automation-extension))
+
+- **Stack:** TypeScript · Chrome Extension · LLM
+
+---
+
+# Simple App Logging API
+
+Minimal Supabase-backed logging API for Vercel serverless functions with a static log viewer. ([repo](https://github.com/partho5/simple-app-logging-api))
+
+---
+
+# Latest News per Industry
+
+Scrapes and organises the latest news by industry. ([repo](https://github.com/partho5/latest-news-per-industry))
+
+---
+
+# Faceless Cinematic Video Production Pipeline
+
+Automated faceless-YouTube pipeline: topic in, cinematic 1080p video out. AI script, narrated TTS, word-timed captions, 10-layer render, QA and upload. ([repo](https://github.com/partho5/faceless-cinematic-video-production-pipeline))
+
+- **Stack:** Python · LLM · TTS · FFmpeg
+
+---
+
+# Live Presentation Cue Deck
+
+PySide6 desktop app for recording video tutorials: loops a fullscreen background video with a floating always-on-top checklist of talking points you click through live. ([repo](https://github.com/partho5/Live-Presentation-Cue-Deck))
+
+---
+
+# Claude Code Permission Sound
+
+Plays an audio alert whenever Claude Code (CLI or VS Code) asks for approval or input. ([repo](https://github.com/partho5/claude-code-permission-sound))
+
+---
+
+# DownFlix – Local-First Media Streaming
+
+Turns a personal video collection into a private Netflix-like experience with offline playback, smart organisation and local device sync. ([repo](https://github.com/partho5/DownFlix))
+
+- **Stack:** TypeScript
+
+---
+
+# TopClipsFromMovie
+
+Extracts exciting clips from full-length movies, edits them into short-form reels and schedules them to Facebook Pages. ([repo](https://github.com/partho5/TopClipsFromMovie))
+
+- **Stack:** Python
+
+---
+
+# AI-Powered YouTube Title Generator
+
+Research pipeline combining YouTube Suggest, Google Trends and YouTube Data API v3 with GPT to generate optimised titles from a raw idea. ([repo](https://github.com/partho5/ai-powered-youtube-title-generator))
+
+- **Stack:** TypeScript · OpenAI
+
+---
+
+# ARWrench AI – "Mechanic in Your Pocket" API
+
+FastAPI service that owns the AI reasoning for a mobile diagnostics app: drives the diagnostic conversation, requests photos when needed and declares findings. ([repo](https://github.com/partho5/Wrench))
+
+- **Stack:** Python · FastAPI · LLM
+
+---
+
+# AI Journalist Agent
+
+Scrapes news sources, filters and ranks articles with an LLM, writes Facebook-ready editorials and drip-posts one per hour to a Page. ([repo](https://github.com/partho5/ai-journalist))
+
+- **Stack:** Python · OpenAI
+
+---
+
+# Facebook Proxy Poster
+
+Privacy-first web app for posting anonymously to a Facebook Page. No accounts, no stored user data. ([repo](https://github.com/partho5/facebook-proxy-posting))
+
+- **Stack:** Python · FastAPI · Nginx
+
+---
+
 # SEO Article Writer - OpenAI, AI Agent
 
 An advanced AI tool that can  **mimic Human-Writing style** in a degree that you can't tell the difference. generates **SEO-friendly, long-form articles** with **featured image** and **in-article images**—instantly. It performs complete On-page SEO along with the article.  It writes all the articles complying **Google's E-E-A-T** guideline.
